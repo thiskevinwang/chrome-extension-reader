@@ -1,0 +1,76 @@
+#main-content-reader-control {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  z-index: 2147483647;
+}
+
+#main-content-reader-control[data-visible="true"] {
+  display: inline-flex;
+}
+
+#main-content-reader-control button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 999px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease,
+    color 120ms ease, border-color 120ms ease;
+}
+
+#main-content-reader-control button:focus-visible {
+  outline: 3px solid rgba(77, 144, 254, 0.8);
+  outline-offset: 2px;
+}
+
+button.main-content-reader-control {
+  border: none;
+  background: #2d7ff9;
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+button.main-content-reader-control:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+}
+
+button.main-content-reader-select {
+  border: 2px solid #2d7ff9;
+  background: #ffffff;
+  color: #2d7ff9;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+button.main-content-reader-select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+}
+
+button.main-content-reader-select[data-active="true"] {
+  background: #2d7ff9;
+  color: #ffffff;
+}
+
+.main-content-reader-word {
+  transition: color 80ms ease-in-out;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.main-content-reader-word--active {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-decoration-color: #009922;
+  /* text-decoration-skip-ink: none; */
+}

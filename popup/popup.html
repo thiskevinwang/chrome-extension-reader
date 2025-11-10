@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Main Content Reader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <section class="popup__section popup__status">
+        <button id="toggle" type="button" class="popup__button">Play</button>
+        <span id="status" class="popup__state">Idle</span>
+      </section>
+      <section class="popup__section">
+        <label for="wpm" class="popup__label">Words per minute</label>
+        <input id="wpm" class="popup__input" type="number" min="60" max="1200" step="10" />
+      </section>
+      <section class="popup__hint">
+        <p>Press spacebar on the page to toggle play and pause.</p>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
